@@ -76,7 +76,7 @@ kind: Service
 metadata:
   name: backend
 spec:
-  type: LoadBalancer
+  type: ClusterIP
   selector:
     app: backend
   ports:
